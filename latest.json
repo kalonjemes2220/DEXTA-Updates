@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.2.27",
-  "apkUrl": "https://github.com/kalonjemes2220/DEXTA-Updates/releases/download/v2.2.27/DEXTA-Browser.apk",
-  "sha256": "efd51b761f13448cb102e8a8ac73bc67c0a52e29c3262cb1fce4e9afd05d07c7",
+  "versionCode": 28,
+  "versionName": "2.2.28",
+  "apkUrl": "https://github.com/kalonjemes2220/DEXTA-Updates/releases/download/v2.2.28/DEXTA-Browser.apk",
+  "sha256": "e634b9cfcf92e0207be5533f0b07de36f680d151468bb3f8a36bb0e084fd5f07",
   "signerSha256": "4ce1cfcd5dfeca0972e177402b6917f0968706b56e704f3d3050472d7db37945",
-  "notes": "DEXTA Browser 2.2.27"
+  "notes": "DEXTA Browser 2.2.28"
 }
